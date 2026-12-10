@@ -1,8 +1,8 @@
 # HolmesGPT
 ### 背景信息
-**项目介绍：** HolmesGPT 是一个**开源的 SRE 故障排查 AI Agent（AIOps）**，它可以从一条告警或一个排障问题出发，调用工具查询日志、监控指标和集群状态，把分散的线索汇总成诊断结论和排查建议。
-Github：https://github.com/HolmesGPT/holmesgpt
-项目主页：https://www.cncf.io/projects/holmesgpt/  
+**项目介绍：** HolmesGPT 是一个**开源的 SRE 故障排查 AI Agent（AIOps）**，它可以从一条告警或一个排障问题出发，调用工具查询日志、监控指标和集群状态，把分散的线索汇总成诊断结论和排查建议。  
+**Github：** https://github.com/HolmesGPT/holmesgpt  
+**项目主页：** https://www.cncf.io/projects/holmesgpt/  
 **学习目的：** 以 HolmesGPT 为案例，学习工具调用型 LLM Agent 的架构与搭建方式，并动手实现一个最小版本。
 
 ### 工程调用链
